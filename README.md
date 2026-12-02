@@ -100,3 +100,188 @@
 ## Project Contributions
 - Assigned Roles
 - Completed Project Plan
+
+## Additional Journal Entries (October–November 2026)
+
+## 10/05/2026
+### Tutorial Tasks Completed
+- Worked on the project plan.
+- Inspected browser cookies and discussed privacy.
+- Inspected DNS root servers.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about browser cookies, privacy, and DNS root servers here.
+### Project Contributions
+- Worked on the project plan.
+
+## 10/07/2026
+### Tutorial Tasks Completed
+- Scanned nearby Wi-Fi networks.
+- Identified SSIDs, channels, bands, and security modes.
+- Accessed Wi-Fi router or emulator settings.
+- Analyzed Wi-Fi configuration choices.
+- Connected wireless settings to network performance and security.
+- Worked on the group project during lab time.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add observations about the Wi-Fi networks and configuration choices here.
+### Project Contributions
+- Worked on the group project during lab time.
+
+## 10/12/2026
+### Tutorial Tasks Completed
+- Learned about Azure resource organization.
+- Created and managed Azure resources.
+- Deployed a virtual machine in Azure.
+- Configured network access using security rules.
+- Installed and configured a web server.
+- Created cloud storage.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the Azure resources and configuration steps here.
+### Project Contributions
+- Add project updates here.
+
+## 10/14/2026
+### Tutorial Tasks Completed
+- Drew HTTP packet diagrams.
+- Analyzed ARP and ICMP packets in Wireshark.
+- Reviewed malware traffic analysis.
+- Reflected on tools used so far.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add observations from the packet analysis and reflection here.
+### Project Contributions
+- Add project updates here.
+
+## 10/19/2026
+### Tutorial Tasks Completed
+- Worked on the project draft.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about progress on the project draft here.
+### Project Contributions
+- Worked on the project draft.
+
+## 10/21/2026
+### Tutorial Tasks Completed
+- Analyzed HTTP packets in Wireshark.
+- Captured HTTP traffic using tcpdump.
+- Drew packet encapsulation diagrams.
+- Identified addresses at different protocol layers.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add observations from the HTTP traffic and packet encapsulation activities here.
+### Project Contributions
+- Add project updates here.
+
+## 10/26/2026
+### Tutorial Tasks Completed
+- Reviewed CIA protections.
+- Studied threat sources and their motivations.
+- Explored vulnerabilities and vulnerability disclosures.
+- Reviewed the OWASP Top 10 vulnerabilities.
+- Explored the MITRE ATT&CK database.
+- Worked on the project.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the vulnerabilities and threats reviewed here.
+### Project Contributions
+- Worked on the project.
+
+## 10/28/2026
+### Tutorial Tasks Completed
+- Created an asset inventory.
+- Conducted a risk analysis for the project.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the assets and risks identified here.
+### Project Contributions
+- Conducted risk analysis for the project.
+
+## 11/02/2026
+### Tutorial Tasks Completed
+- Continued the security management tutorial tasks.
+- Continued working on the project.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about progress on the risk analysis and project here.
+### Project Contributions
+- Continued working on the project.
+
+## 11/04/2026
+### Tutorial Tasks Completed
+- Selected Essential Eight mitigation strategies.
+- Selected and justified NIST SP 800-53 controls.
+- Linked security controls to identified risks.
+- Encrypted and decrypted files and shared a secret key.
+- Examined Linux password storage in `/etc/shadow`.
+- Configured key-based authentication.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the controls selected and the security activities here.
+### Project Contributions
+- Add project updates here.
+
+## 11/09/2026
+### Tutorial Tasks Completed
+- Worked on the project report.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about progress on the project report here.
+### Project Contributions
+- Worked on the project report.
+
+## 11/11/2026
+### Tutorial Tasks Completed
+- Completed the NIST NICE Self-Assessment.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the self-assessment and career areas explored here.
+### Project Contributions
+- Add project updates here.
+
+## 11/16/2026
+### Tutorial Tasks Completed
+- Worked on finalizing the GitHub Journal.
+- Worked on the Cyber Security Learning Toolkit.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the journal and toolkit here.
+### Project Contributions
+- Add project updates here.
+
+## 11/18/2026
+### Tutorial Tasks Completed
+- Finalized the GitHub Journal.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add any final notes about completing the journal here.
+### Project Contributions
+- Add project updates here.
+
+## 11/23/2026
+### Tutorial Tasks Completed
+- Attended the virtual class.
+- Worked on the project.
+- Worked on the Cyber Security Learning Toolkit.
+### Screenshots / Command Outputs
+- Add screenshots or command outputs here.
+### Notes & Explanations
+- Add notes about the virtual class and work completed here.
+### Project Contributions
+- Worked on the project.
