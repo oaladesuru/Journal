@@ -7,7 +7,7 @@
 ### Screenshots / Command Outputs
 -![GitHub account creation](https://github.com/oaladesuru/Journal/blob/main/Screenshot%202026-09-09%20164747.png?raw=true)
 ### Notes & Explanations
-- Created GitHub account for journal entries as well as other projects and assignments. Proof ^^
+- Created GitHub account for journal entries as well as other projects and assignments. Proof ^^ 
 ### Project Contributions
 - N/A, group for project has not been formed yet.
 
@@ -105,101 +105,13 @@
 
 ## 10/05/2026
 ### Tutorial Tasks Completed
-- Inspected cookies for a website I regularly visit using browser developer tools.
-- Researched how DNS root servers help with name resolution.
-- Designed a small IPv4 test network with two LANs, three networks, and a router-to-router link.
-
+- Worked on the project plan.
+- Inspected browser cookies and discussed privacy.
+- Inspected DNS root servers.
 ### Screenshots / Command Outputs
-- Add screenshots of the cookies, DNS process, and network design here.
-
+- Add screenshots or command outputs here.
 ### Notes & Explanations
-
-#### Task 1: Cookies
-I used the developer tools in my browser to look at cookies for a website I use often. The cookies showed that websites can store session IDs, login status, user preferences, and identifiers used for analytics or advertising. I did not show the cookie values because they can be private or sensitive.
-
-#### Task 2: DNS Root Servers
-When I enter `www.lmu.edu` in a browser, the browser asks a DNS resolver for the IP address. If the resolver does not already have the answer, it starts the lookup at a DNS root server.
-
-The root server does not know the final IP address. It sends the resolver to the `.edu` top-level domain servers. The `.edu` server then sends the resolver to the authoritative DNS server for `lmu.edu`. That server gives the resolver the IP address for `www.lmu.edu`, and the resolver sends it back to my computer.
-
-The lookup process is:
-1. The browser asks the DNS resolver for `www.lmu.edu`.
-2. The resolver asks a root server because it does not have the answer cached.
-3. The root server sends the resolver to the `.edu` TLD servers.
-4. The `.edu` TLD server sends the resolver to the authoritative server for `lmu.edu`.
-5. The `lmu.edu` server returns the IP address for `www.lmu.edu`.
-6. The resolver gives the answer to the browser and stores it for future requests.
-
-```mermaid
-sequenceDiagram
-    participant U as User computer
-    participant R as DNS resolver
-    participant Root as Root server
-    participant TLD as .edu TLD server
-    participant Auth as lmu.edu authoritative server
-
-    U->>R: What is the IP address for www.lmu.edu?
-    R->>Root: Where should I look for .edu?
-    Root-->>R: Ask a .edu TLD server
-    R->>TLD: Where is lmu.edu authoritative DNS?
-    TLD-->>R: Ask the lmu.edu authoritative server
-    R->>Auth: Resolve www.lmu.edu
-    Auth-->>R: Website IP address
-    R-->>U: Website IP address
-```
-
-#### Task 3: IP Network Design
-I designed a test network that is separate from a real workplace network. It has two switched Ethernet LANs connected through a point-to-point 1 Gb/s Ethernet link between two routers. There are three IPv4 networks, and each one uses a `/24` subnet mask.
-
-**IP addresses**
-
-| Device | Interface | IP address |
-|---|---|---|
-| PC1 | Ethernet | `192.168.10.11/24` |
-| PC2 | Ethernet | `192.168.10.12/24` |
-| PC3 | Ethernet | `192.168.10.13/24` |
-| Router A | LAN | `192.168.10.1/24` |
-| Router A | WAN | `192.168.30.1/24` |
-| PC4 | Ethernet | `192.168.20.11/24` |
-| PC5 | Ethernet | `192.168.20.12/24` |
-| Router B | LAN | `192.168.20.1/24` |
-| Router B | WAN | `192.168.30.2/24` |
-
-The LANs use `192.168.10.0/24` and `192.168.20.0/24`. The WAN link uses `192.168.30.0/24`. The switches work at Layer 2, so they do not need IP addresses in this plan.
-
-**Network diagram**
-
-```mermaid
-flowchart LR
-    PC1[PC1<br/>192.168.10.11] --- SW1[Switch 1]
-    PC2[PC2<br/>192.168.10.12] --- SW1
-    PC3[PC3<br/>192.168.10.13] --- SW1
-    SW1 --- RA[Router A<br/>LAN: 192.168.10.1<br/>WAN: 192.168.30.1]
-
-    RA ---|1 Gb/s Ethernet<br/>192.168.30.0/24| RB[Router B<br/>WAN: 192.168.30.2<br/>LAN: 192.168.20.1]
-
-    RB --- SW2[Switch 2]
-    SW2 --- PC4[PC4<br/>192.168.20.11]
-    SW2 --- PC5[PC5<br/>192.168.20.12]
-```
-
-**Routing tables**
-
-| Device | Destination | Next hop / interface |
-|---|---|---|
-| PC1, PC2, PC3 | `192.168.10.0/24` | Directly connected |
-| PC1, PC2, PC3 | Other networks | Router A at `192.168.10.1` |
-| PC4, PC5 | `192.168.20.0/24` | Directly connected |
-| PC4, PC5 | Other networks | Router B at `192.168.20.1` |
-| Router A | `192.168.10.0/24` | Directly connected LAN |
-| Router A | `192.168.30.0/24` | Directly connected WAN |
-| Router A | `192.168.20.0/24` | Router B at `192.168.30.2` |
-| Router B | `192.168.20.0/24` | Directly connected LAN |
-| Router B | `192.168.30.0/24` | Directly connected WAN |
-| Router B | `192.168.10.0/24` | Router A at `192.168.30.1` |
-
-The PCs use their local router as the gateway for networks outside their own LAN. The routers use static routes to reach the other LAN.
-
+- Add notes about browser cookies, privacy, and DNS root servers here.
 ### Project Contributions
 - Worked on the project plan.
 
@@ -208,12 +120,9 @@ The PCs use their local router as the gateway for networks outside their own LAN
 - Checked Wi-Fi details and compared nearby access points.
 - Looked through wireless router settings and considered which ones affect security and signal quality.
 - Continued working on the group project and preparing the draft.
-
 ### Screenshots / Command Outputs
 - Add a screenshot of the Wi-Fi details and the access point settings here. Hide any personal information before sharing.
-
 ### Notes & Explanations
-
 #### Task 1: Wi-Fi Details
 I used `netsh wlan show interfaces` to check the Wi-Fi connection details on my device. I still need to add the actual access point details I recorded; I have left the values blank rather than guess them.
 
@@ -228,7 +137,6 @@ I have not added a settings screenshot yet. I should take one from the router or
 
 #### Task 3: Project
 I used lab time to keep working on the group project and get the draft closer to ready. I also need to ask the professor for feedback on any parts we are unsure about.
-
 ### Project Contributions
 - Continued working on the group project and its draft.
 
@@ -285,18 +193,81 @@ I used lab time to keep working on the group project and get the draft closer to
 
 ## 10/26/2026
 ### Tutorial Tasks Completed
-- Reviewed CIA protections.
-- Studied threat sources and their motivations.
-- Explored vulnerabilities and vulnerability disclosures.
-- Reviewed the OWASP Top 10 vulnerabilities.
-- Explored the MITRE ATT&CK database.
-- Worked on the project.
+- Selected four NIST Cybersecurity Framework Protect and Detect subcategories for the project.
+- Expanded the project asset inventory to cover six asset types.
+- Conducted a risk analysis using the project template spreadsheet.
 ### Screenshots / Command Outputs
 - Add screenshots or command outputs here.
+
 ### Notes & Explanations
-- Add notes about the vulnerabilities and threats reviewed here.
+For this draft, I treated the project as a small group-developed application with shared project files, team accounts, development devices, and hosted services. I should update the examples below if any of these do not match our actual project.
+
+#### Task 1: Security Objectives
+
+| Function | Category | Subcategory | Why it matters for the project / risk it helps reduce |
+|---|---|---|---|
+| Protect | Access Control (PR.AC) | PR.AC-1: Identities and credentials are issued, managed, verified, revoked, and audited. | Team members should have their own accounts and only the access they need. This helps reduce unauthorized access from guessed, shared, or stolen passwords and makes it easier to remove access when a member leaves. |
+| Protect | Data Security (PR.DS) | PR.DS-1: Data-at-rest is protected. | Project files, configuration, and any user data should not be exposed if a device or storage account is lost or accessed by someone without permission. Access controls and encryption help reduce data theft or accidental disclosure. |
+| Detect | Security Continuous Monitoring (DE.CM) | DE.CM-1: The network is monitored to detect potential cybersecurity events. | Monitoring activity on the project network or hosted environment can help spot unusual connections, scanning, or repeated login attempts before they cause more damage. |
+| Detect | Anomalies and Events (DE.AE) | DE.AE-1: A baseline of network operations and expected data flows is established and managed. | Knowing what normal project traffic and access look like makes unusual changes easier to notice, such as unexpected data transfers or connections to unfamiliar systems. This can help identify compromised accounts or malware activity. |
+
+#### Task 2: Asset Inventory
+
+These tables are a working inventory for the project scenario above. Asset names and IDs are examples, not real serial numbers or account details.
+
+**Data assets**
+
+| Asset / identifier | Description | Classification | Important protections |
+|---|---|---|---|
+| Project source and report files (`DATA-01`) | Code, diagrams, and project documentation | Internal | Confidentiality: limit repository access; Integrity: version control and reviews; Availability: backups |
+| Test data (`DATA-02`) | Sample records used during testing | Internal; use synthetic data where possible | Confidentiality: do not use real personal data; Integrity: control edits; Availability: keep a clean copy |
+| Account and configuration notes (`DATA-03`) | Setup instructions and non-secret configuration | Internal | Confidentiality: restrict sharing; Integrity: track changes; Availability: store in the project repository |
+
+**Hardware assets**
+
+| Asset / identifier | Description | Example identifying information | Protections |
+|---|---|---|---|
+| Development laptop (`HW-01`) | Team member computer used for project work | Asset tag `DEV-LT-01` | Screen lock, disk encryption, updates, endpoint protection |
+| Test server or VM host (`HW-02`) | Machine running the development or test environment | Asset tag `TEST-HOST-01` | Restricted administration, patching, backups, network isolation |
+| Network router (`HW-03`) | Router used to connect the test environment | Asset tag `NET-RTR-01` | Change default credentials, update firmware, restrict management access |
+
+**Software assets**
+
+| Asset / identifier | Description | Owner / location | Protections |
+|---|---|---|---|
+| Project application (`SW-01`) | Application or prototype being developed | Project team repository | Code review, dependency updates, testing, least privilege |
+| Operating system (`SW-02`) | OS on development devices and test VM | Device / VM | Security updates, supported versions, host firewall |
+| Git client and repository tools (`SW-03`) | Tools used to track and review project changes | Team devices / repository | MFA where available, protected credentials, access review |
+
+**People assets**
+
+| Asset / identifier | Role | Access needed | Protections |
+|---|---|---|---|
+| Project team members (`PE-01`) | Develop, test, and document the project | Access only to assigned project resources | Individual accounts, MFA where available, brief security guidance |
+| Project lead (`PE-02`) | Coordinates work and approves changes | Repository administration as needed | MFA, limited admin access, documented handover |
+| Instructor / reviewer (`PE-03`) | Provides feedback on the draft | Read-only access to shared deliverables when needed | Share only the material needed for review |
+
+**Service assets**
+
+| Asset / identifier | Description | Example provider / location | Protections |
+|---|---|---|---|
+| Source repository (`SVC-01`) | Stores code and project documents | GitHub project repository | MFA, least-privilege permissions, branch review, backups |
+| Cloud or virtual machine hosting (`SVC-02`) | Runs the test application or server | Azure or course lab, if used | Security groups, patching, logging, no unnecessary public ports |
+| Network / internet access (`SVC-03`) | Connectivity used by the team and test environment | Campus or home network | Firewall, secure Wi-Fi, avoid exposing test services publicly |
+
+**Facility assets**
+
+| Asset / identifier | Description | Location / example | Protections |
+|---|---|---|---|
+| Team work area (`FAC-01`) | Place where project work is done | Campus lab or home workspace | Lock devices when away; prevent shoulder surfing |
+| Network equipment area (`FAC-02`) | Physical location of router or test equipment | Lab or secure home location | Limit physical access; keep equipment ventilated and secured |
+| Backup storage location (`FAC-03`) | Location holding copies of project files | Approved cloud storage or encrypted external drive | Access restrictions, encryption, and periodic restore checks |
+
+#### Task 4: Risk Analysis
+I completed the risk analysis in the project template spreadsheet, so I have not copied it into this journal.
+
 ### Project Contributions
-- Worked on the project. (PJ draft due 23 Oct; CS8)
+- Added security objectives and asset information to the project work and completed the risk analysis spreadsheet.
 
 ## 10/28/2026
 ### Tutorial Tasks Completed
