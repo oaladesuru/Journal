@@ -94,7 +94,7 @@
 ![UK](https://github.com/oaladesuru/Journal/blob/main/Screenshot%202026-09-28%20144426.png?raw=true)
 ![IP](https://github.com/oaladesuru/Journal/blob/main/Screenshot%202026-09-28%20150051.png?raw=true)
 ## Notes and Explanations
-- My computer sent packets that hopped before reaching www.gov.uk. The first few hops were private IPs, then traffic moved through routers owned by Zayo, then reached Fastly which is a CDN that hosts the UK Government website.
+- My computer sent packets that hopped before reaching www.gov.uk. The first few hops were private IPs, then traffic moved through routers owned by Zayo, then reached Fastly which is a CDN that hosts [...]
 - Internet delay was higher than local communication because of the distance, number of hops, and busy networks can also cause delays.
 - Using What's my IP succesfully gave me my IP address and location.
 ## Project Contributions
@@ -234,32 +234,18 @@ I used lab time to keep working on the group project and get the draft closer to
 
 ## 10/12/2026
 ### Tutorial Tasks Completed
-- Checked the Wi-Fi information available on my device, including the connected access point details.
-- Reviewed wireless access point settings and considered changes for security and performance.
-- Continued working on the group project draft and identified questions to ask the professor.
-
+- Learned about Azure resource organization.
+- Created and managed Azure resources.
+- Deployed a virtual machine in Azure.
+- Configured network access using security rules.
+- Installed and configured a web server.
+- Created cloud storage.
 ### Screenshots / Command Outputs
-- Add a screenshot of the Wi-Fi interface details and access point settings here. Hide the Wi-Fi password and any personal information.
-
+- Add screenshots or command outputs here.
 ### Notes & Explanations
-
-#### Task 1: View Wi-Fi Details
-I used `netsh wlan show interfaces` to check the wireless connection on my device. It can show details about the connected network, such as the SSID, BSSID, signal, channel, and receive/transmit rates. I still need to enter the values from my own device rather than guess them.
-
-| Access point | SSID | BSSID | Band / frequency | Channel | Data rate |
-|---|---|---|---|---|---|
-| 1 | Add the value from my device | Add the value from my device | Add the value from my device | Add the value from my device | Add the value from my device |
-
-#### Task 2: Wi-Fi Access Point
-The main settings I would check are the security mode, password, WPS, channel, and frequency band. I would choose WPA3 if my devices support it, or WPA2-AES otherwise, and use a strong password that is not reused elsewhere. I would turn off WPS because it can make joining the network less secure. I would also check nearby networks before choosing a channel to reduce interference. The 2.4 GHz band has better range, while 5 GHz is often faster at shorter distances. I would keep the router firmware up to date as well.
-
-I have not included a router settings screenshot yet. Before adding one, I would make sure the password and other private details are not visible.
-
-#### Task 3: Project
-I continued working on the project draft during the tutorial. I also noted questions and areas where we could use feedback from the professor before submitting it.
-
+- Add notes about Azure resource organization, the virtual machine, network security rules, web server, and cloud storage here.
 ### Project Contributions
-- Continued working on the project draft and prepared questions for the professor.
+- Continued working on the project. (CS6)
 
 ## 10/14/2026
 ### Tutorial Tasks Completed
@@ -270,7 +256,7 @@ I continued working on the project draft during the tutorial. I also noted quest
 ### Screenshots / Command Outputs
 - Add screenshots or command outputs here.
 ### Notes & Explanations
-- Add observations from the packet analysis and reflection here.
+- Add observations from the packet diagrams, Wireshark analysis, malware traffic activity, and reflection here.
 ### Project Contributions
 - Add project updates here.
 
@@ -282,7 +268,7 @@ I continued working on the project draft during the tutorial. I also noted quest
 ### Notes & Explanations
 - Add notes about progress on the project draft here.
 ### Project Contributions
-- Worked on the project draft.
+- Worked on the project draft. (CS7)
 
 ## 10/21/2026
 ### Tutorial Tasks Completed
@@ -293,7 +279,7 @@ I continued working on the project draft during the tutorial. I also noted quest
 ### Screenshots / Command Outputs
 - Add screenshots or command outputs here.
 ### Notes & Explanations
-- Add observations from the HTTP traffic and packet encapsulation activities here.
+- Add observations about the HTTP traffic and packet encapsulation activities here.
 ### Project Contributions
 - Add project updates here.
 
@@ -310,7 +296,7 @@ I continued working on the project draft during the tutorial. I also noted quest
 ### Notes & Explanations
 - Add notes about the vulnerabilities and threats reviewed here.
 ### Project Contributions
-- Worked on the project.
+- Worked on the project. (PJ draft due 23 Oct; CS8)
 
 ## 10/28/2026
 ### Tutorial Tasks Completed
