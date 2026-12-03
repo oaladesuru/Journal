@@ -69,7 +69,7 @@
 ### Notes & Explanations
 - The purpose of ARP packets are to map an IPv4 address to a MAC address so devices on the same LAN can deliver frams to the correct machine.
 - From the screenshot of the ARP table, only one entry is reachable: 00-00-5E-00-01-09. It is not a single computer, it is a multicast group.
-- The network diagram shows two switched LAN designs. The first design connects four PCs to one central switch, while the second uses a star topology with eight PCs connected through three switches. This demonstrates how switches allow devices on the same LAN to communicate efficiently.
+- The network diagram shows two switched LAN designs. The first design connects four PCs to one central switch, while the second uses a star topology with eight PCs connected through three switches. T[...]
 ### Project Contributions
 - Formed group
 ## Reflection
@@ -117,16 +117,105 @@
 
 ## 10/07/2026
 ### Tutorial Tasks Completed
-- Scanned nearby Wi-Fi networks.
-- Identified SSIDs, channels, bands, and security modes.
-- Accessed Wi-Fi router or emulator settings.
-- Analyzed Wi-Fi configuration choices.
-- Connected wireless settings to network performance and security.
-- Worked on the group project during lab time.
+- Inspected cookies for a regularly visited website using browser developer tools.
+- Learned how DNS root servers help resolve domain names.
+- Designed an isolated IPv4 test network with two LANs connected by a router-to-router link.
+
 ### Screenshots / Command Outputs
-- Add screenshots or command outputs here.
+- Add screenshots of the cookie names or categories, DNS diagram, and network design here. Hide any personal cookie values before sharing.
+
 ### Notes & Explanations
-- Add observations about the Wi-Fi networks and configuration choices here.
+
+#### Task 1: View Your Cookies
+I used my browser's developer tools to inspect the cookies stored for a website I regularly visit. Cookies can store information such as a session identifier to keep a user signed in, preferences such as language or theme, and identifiers used for analytics or advertising. The exact information depends on the website. I did not include the cookie values because they may be private or sensitive.
+
+#### Task 2: DNS Root Servers
+When a user requests `www.lmu.edu`, the DNS root server helps the DNS resolver find the next server to ask. It does not usually provide the website's final IP address. Instead, it refers the resolver to the `.edu` Top-Level Domain (TLD) servers. The resolver then follows the referrals until it reaches a DNS server authoritative for `lmu.edu`, which can provide the record for `www.lmu.edu`.
+
+A simplified lookup proceeds as follows:
+1. The user's computer asks its configured DNS resolver for the address of `www.lmu.edu`.
+2. If the resolver does not already have a valid cached answer, it queries a DNS root server.
+3. The root server refers the resolver to the `.edu` TLD servers.
+4. The resolver asks a `.edu` TLD server, which refers it to the authoritative DNS server for `lmu.edu`.
+5. The resolver asks that authoritative server for `www.lmu.edu`.
+6. The authoritative server returns the requested IP address (or another relevant DNS record).
+7. The resolver returns the result to the user's computer and may cache it for later requests.
+
+```mermaid
+sequenceDiagram
+    participant U as User computer
+    participant R as DNS resolver
+    participant Root as Root server
+    participant TLD as .edu TLD server
+    participant Auth as Authoritative DNS server for lmu.edu
+
+    U->>R: What is the IP address for www.lmu.edu?
+    R->>Root: Find the DNS server for .edu
+    Root-->>R: Referral to .edu TLD servers
+    R->>TLD: Find the authoritative server for lmu.edu
+    TLD-->>R: Referral to lmu.edu authoritative DNS
+    R->>Auth: Resolve www.lmu.edu
+    Auth-->>R: Website IP address
+    R-->>U: Website IP address
+```
+
+#### Task 3: IP Network Design
+I designed a small test network that is physically separate from the employer's real network. It uses two switched Ethernet LANs connected by a 1 Gb/s point-to-point Ethernet link between two routers. Each of the three IPv4 networks uses a `/24` mask.
+
+**Addressing plan**
+
+| Device | Interface | Connected to | IPv4 address |
+|---|---|---|---|
+| PC1 | Ethernet | Switch 1 / LAN 1 | `192.168.10.11/24` |
+| PC2 | Ethernet | Switch 1 / LAN 1 | `192.168.10.12/24` |
+| PC3 | Ethernet | Switch 1 / LAN 1 | `192.168.10.13/24` |
+| Router A | LAN interface | Switch 1 / LAN 1 | `192.168.10.1/24` |
+| Router A | WAN interface | Router B | `192.168.30.1/24` |
+| PC4 | Ethernet | Switch 2 / LAN 2 | `192.168.20.11/24` |
+| PC5 | Ethernet | Switch 2 / LAN 2 | `192.168.20.12/24` |
+| Router B | LAN interface | Switch 2 / LAN 2 | `192.168.20.1/24` |
+| Router B | WAN interface | Router A | `192.168.30.2/24` |
+
+The network addresses are `192.168.10.0/24` for LAN 1, `192.168.20.0/24` for LAN 2, and `192.168.30.0/24` for the router-to-router link. The switches operate at Layer 2, so they do not need IP addresses for this design.
+
+**Network diagram**
+
+```mermaid
+flowchart LR
+    PC1[PC1<br/>192.168.10.11] --- SW1[Switch 1]
+    PC2[PC2<br/>192.168.10.12] --- SW1
+    PC3[PC3<br/>192.168.10.13] --- SW1
+    SW1 --- RA[Router A<br/>LAN: 192.168.10.1<br/>WAN: 192.168.30.1]
+
+    RA ---|1 Gb/s Ethernet<br/>192.168.30.0/24| RB[Router B<br/>WAN: 192.168.30.2<br/>LAN: 192.168.20.1]
+
+    RB --- SW2[Switch 2]
+    SW2 --- PC4[PC4<br/>192.168.20.11]
+    SW2 --- PC5[PC5<br/>192.168.20.12]
+```
+
+**Simplified routing tables**
+
+Each PC has a directly connected route for its own LAN and uses its local router interface as the default gateway.
+
+| Device | Destination network | Next hop / interface |
+|---|---|---|
+| PC1, PC2, PC3 | `192.168.10.0/24` | Directly connected |
+| PC1, PC2, PC3 | Other networks | Default gateway `192.168.10.1` |
+| PC4, PC5 | `192.168.20.0/24` | Directly connected |
+| PC4, PC5 | Other networks | Default gateway `192.168.20.1` |
+
+| Router | Destination network | Next hop / interface |
+|---|---|---|
+| Router A | `192.168.10.0/24` | Directly connected, LAN interface |
+| Router A | `192.168.30.0/24` | Directly connected, WAN interface |
+| Router A | `192.168.20.0/24` | Via `192.168.30.2` |
+| Router B | `192.168.20.0/24` | Directly connected, LAN interface |
+| Router B | `192.168.30.0/24` | Directly connected, WAN interface |
+| Router B | `192.168.10.0/24` | Via `192.168.30.1` |
+
+The static routes allow each router to forward traffic to the LAN behind the other router. The PCs use their local router as the gateway when communicating with a device outside their own `/24` network.
+
 ### Project Contributions
 - Worked on the group project during lab time.
 
