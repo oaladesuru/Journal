@@ -234,18 +234,32 @@ I used lab time to keep working on the group project and get the draft closer to
 
 ## 10/12/2026
 ### Tutorial Tasks Completed
-- Learned about Azure resource organization.
-- Created and managed Azure resources.
-- Deployed a virtual machine in Azure.
-- Configured network access using security rules.
-- Installed and configured a web server.
-- Created cloud storage.
+- Checked the Wi-Fi information available on my device, including the connected access point details.
+- Reviewed wireless access point settings and considered changes for security and performance.
+- Continued working on the group project draft and identified questions to ask the professor.
+
 ### Screenshots / Command Outputs
-- Add screenshots or command outputs here.
+- Add a screenshot of the Wi-Fi interface details and access point settings here. Hide the Wi-Fi password and any personal information.
+
 ### Notes & Explanations
-- Add notes about the Azure resources and configuration steps here.
+
+#### Task 1: View Wi-Fi Details
+I used `netsh wlan show interfaces` to check the wireless connection on my device. It can show details about the connected network, such as the SSID, BSSID, signal, channel, and receive/transmit rates. I still need to enter the values from my own device rather than guess them.
+
+| Access point | SSID | BSSID | Band / frequency | Channel | Data rate |
+|---|---|---|---|---|---|
+| 1 | Add the value from my device | Add the value from my device | Add the value from my device | Add the value from my device | Add the value from my device |
+
+#### Task 2: Wi-Fi Access Point
+The main settings I would check are the security mode, password, WPS, channel, and frequency band. I would choose WPA3 if my devices support it, or WPA2-AES otherwise, and use a strong password that is not reused elsewhere. I would turn off WPS because it can make joining the network less secure. I would also check nearby networks before choosing a channel to reduce interference. The 2.4 GHz band has better range, while 5 GHz is often faster at shorter distances. I would keep the router firmware up to date as well.
+
+I have not included a router settings screenshot yet. Before adding one, I would make sure the password and other private details are not visible.
+
+#### Task 3: Project
+I continued working on the project draft during the tutorial. I also noted questions and areas where we could use feedback from the professor before submitting it.
+
 ### Project Contributions
-- Add project updates here.
+- Continued working on the project draft and prepared questions for the professor.
 
 ## 10/14/2026
 ### Tutorial Tasks Completed
