@@ -205,18 +205,32 @@ The PCs use their local router as the gateway for networks outside their own LAN
 
 ## 10/07/2026
 ### Tutorial Tasks Completed
-- Scanned nearby Wi-Fi networks.
-- Identified SSIDs, channels, bands, and security modes.
-- Accessed Wi-Fi router or emulator settings.
-- Analyzed Wi-Fi configuration choices.
-- Connected wireless settings to network performance and security.
-- Worked on the group project during lab time.
+- Checked Wi-Fi details and compared nearby access points.
+- Looked through wireless router settings and considered which ones affect security and signal quality.
+- Continued working on the group project and preparing the draft.
+
 ### Screenshots / Command Outputs
-- Add screenshots or command outputs here.
+- Add a screenshot of the Wi-Fi details and the access point settings here. Hide any personal information before sharing.
+
 ### Notes & Explanations
-- Add observations about the Wi-Fi networks and configuration choices here.
+
+#### Task 1: Wi-Fi Details
+I used `netsh wlan show interfaces` to check the Wi-Fi connection details on my device. I still need to add the actual access point details I recorded; I have left the values blank rather than guess them.
+
+| Access point | SSID | BSSID | Band / frequency | Channel | Data rate |
+|---|---|---|---|---|---|
+| 1 | Add observed value | Add observed value | Add observed value | Add observed value | Add observed value |
+
+#### Task 2: Access Point Settings
+The settings I would pay the most attention to are the Wi-Fi password, security mode, WPS, channel, and band. I would use WPA3 if the devices support it, or WPA2-AES if they do not. I would turn off WPS and use a strong, unique Wi-Fi password. I would also check which channels are busy nearby and choose a less congested one. For devices that support it, 5 GHz can help with speed, while 2.4 GHz can reach farther. I would check for firmware updates too.
+
+I have not added a settings screenshot yet. I should take one from the router or emulator after checking the options, and avoid showing the Wi-Fi password or other private details.
+
+#### Task 3: Project
+I used lab time to keep working on the group project and get the draft closer to ready. I also need to ask the professor for feedback on any parts we are unsure about.
+
 ### Project Contributions
-- Worked on the group project during lab time.
+- Continued working on the group project and its draft.
 
 ## 10/12/2026
 ### Tutorial Tasks Completed
