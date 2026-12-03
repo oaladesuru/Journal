@@ -401,12 +401,16 @@ I completed the risk analysis in the project template spreadsheet, so I have not
 ## 11/09/2026
 ### Tutorial Tasks Completed
 - Worked on the project report.
+- Asked the tutor for feedback on the project report.
+- Discussed the feedback with the group and identified areas to revise.
+- Prioritized report changes based on the tutor's comments.
 ### Screenshots / Command Outputs
-- Add screenshots or command outputs here.
+- Add a screenshot or notes of the project report feedback here.
 ### Notes & Explanations
-- Add notes about progress on the project report here.
+- During the tutorial, I showed the project report to the tutor and asked for feedback on whether it was clear, complete, and well supported.
+- I noted the tutor's comments and will use them to improve the report before submission.
 ### Project Contributions
-- Worked on the project report.
+- Worked with the group to review the tutor's feedback and plan report revisions.
 
 ## 11/11/2026
 ### Tutorial Tasks Completed
@@ -423,7 +427,7 @@ I completed the risk analysis in the project template spreadsheet, so I have not
 - Worked on finalizing the GitHub Journal.
 - Worked on the Cyber Security Learning Toolkit.
 ### Screenshots / Command Outputs
-- Add screenshots or command Outputs here.
+- Add screenshots or command outputs here.
 ### Notes & Explanations
 - Add notes about the journal and toolkit here.
 ### Project Contributions
